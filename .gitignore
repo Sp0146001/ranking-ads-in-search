@@ -1,0 +1,22 @@
+# Данные и результаты (не попадают в git)
+data/
+*.csv
+*.csv.gz
+submission*
+submission-top10.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# CatBoost
+catboost_info/
+
+# IDE / OS
+.idea/
+.DS_Store
